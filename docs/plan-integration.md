@@ -49,4 +49,12 @@ flowchart TD
 
 </details>
 
+## Testnoteringar
+
+- **Snabba stadsbyten:** Med en simulerad långsam väderhämtning för Göteborg och en snabbare för Kiruna kom Kiruna-svaret först. När Göteborgs äldre svar kom senare visade sidan fortfarande Kiruna.
+- **Offline och återförsök:** Offline visades en felruta med *Försök igen*. När nätet var tillbaka fungerade knappen och Malmö-vädret visades.
+- **Filter:** Rekommendationsraden fanns kvar när filtret ändrades till lunch. Inga lunchrätter markerades för det kalla testvädret. När filtret ändrades till drycker markerades Bryggkaffe, Latte och Varm choklad igen.
+- **Omladdning:** Efter omladdning hämtades menyn och vädret för den förvalda staden Stockholm, och rekommendationen visades.
+- **Rättningar:** Inga funktionsrättningar behövdes i `main.ts`; integrationen fungerade redan. Kommentaren om äldre svar flyttades intill kontrollen som ignorerar dem.
+
 Laserpekare ej inkluderad - inväntar godkännande av inköpsorder
