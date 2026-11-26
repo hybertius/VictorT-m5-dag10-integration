@@ -58,6 +58,7 @@ Skriv `senasteVinner` i `src/senaste.ts`. Läs problemet i kommentaren först. R
 ### Steg 6. Koppla ihop i main.js
 
 Gör TODO 1 till 4 i `src/main.ts`. När du är klar ska det gå att byta stad i listan, se *Laddar...*, sedan vädret, en rekommendationsrad och markerade rätter på menyn. Byter du filter ska markeringen finnas kvar. Ändrar du stad snabbt två gånger ska sidan visa den sista valda staden.
+Todo 1-4 var redan gjorda. Testat => Göteborg + Kiruna => Båda laddar => Resultat Kiruna
 
 ### Steg 7. Prova de svåra fallen
 

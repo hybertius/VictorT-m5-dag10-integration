@@ -120,8 +120,12 @@ async function laddaVader(): Promise<void> {
   tillstand({ typ: "laddar" });
   try {
     const svar = await hamtaVaderSenaste(stad);
+    // Om användaren byter stad snabbt ska sidan visa vädret för den senast valda staden,
+    // även om svaret från en tidigare väderhämtning kommer senare.
+    // Äldre svar får inte skriva över det nyare resultatet.
+    // Luna + Victor
     if (svar.gammal) {
-      return; // ett nyare anrop har startat: ignorera det här svaret
+      return;
     }
     tillstand({ typ: "klar", data: { stad: stad.namn, vader: svar.data } });
   } catch (fel) {
